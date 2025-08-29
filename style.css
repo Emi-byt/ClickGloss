@@ -1,0 +1,210 @@
+body {
+    background: linear-gradient(to right, #FDE9E0, #EBC6F4);
+}
+/*PAGINA INICIAL*/
+.esquerda {
+    position: absolute;
+    top: 10px;
+    right: 1100px;
+}
+
+.centro {
+    max-width: 500px;
+    position: absolute;
+    top: 280px;
+    left: 800px;
+    text-align: center;
+}
+
+.sobrenosbtn {
+  display: block;
+  width: 200px;
+  text-align: center;    /* centraliza o texto */
+  padding: 10px 0;  
+  background-color: #AD49E1; /* cor de fundo */
+  color: #000;          /* cor do texto */
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: 600;
+  border-radius: 6px;
+  position: absolute;
+  top: 430px;
+  left: 145px;
+}
+
+.sobrenosbtn:hover {
+  background-color: white;
+}
+
+.menu {
+  max-width: 500px;
+  list-style: none;  /* remove as bolinhas */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;         /* espaço entre os itens */
+  padding: 0;
+  position: absolute;
+  top: 400px;;
+  right: 300px;
+}
+
+.botao-menu {
+  display: flex;
+  align-items: center;       /* alinha verticalmente */
+  justify-content: center;   /* centraliza horizontalmente */
+  gap: 10px;                 /* espaço entre ícone e texto */
+  width: 200px;
+  padding: 12px;
+  background-color: white;
+  color: #000;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.icon {
+  width: 50px;
+  height: auto;
+}
+
+.botao-menu:hover {
+  background-color: #AD49E1;
+}
+
+.titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 100px;
+    color: #000;
+    margin: 0 0 10px 0;
+}
+
+
+.subtitulo {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #000;
+    margin: 0 0 20px 0;
+    font-family: 'Roboto Mono', monospace;;
+}
+
+
+.descricao {
+    font-size: 30px;
+    line-height: 1.6;
+    color: #000;
+    margin-bottom: 30px;
+    font-family: 'Roboto Mono', monospace;
+}
+
+h2 {
+  font-size: 100px;
+  font-family: 'Playfair Display', serif;
+}
+
+h1 {
+  font-family: 'Roboto Mono', monospace;
+}
+
+/*CABEÇALHO*/
+.faixa-topo {
+  background-color: #AD49E1;
+  text-align: center;
+  padding: 35px;
+  color: #000;
+  font-size: 24px;
+  font-family: 'Roboto Mono', monospace;
+}
+
+/*RODAPÉ*/
+.rodape {
+  text-align: center;
+}
+
+.logo-rodape {
+  width: 150px;
+  height: auto;
+}
+
+/*SOBRE NÓS*/
+.sobre {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+  text-align: justify;
+  flex-wrap: wrap;
+}
+
+.sobre p {
+  max-width: 750px;
+  font-size: 30px;
+  line-height: 1.5;
+  font-family: 'Roboto Mono', monospace;
+  position: absolute;
+  top: 250px;
+  left: 250px;
+}
+
+.foto-equipe {
+  width: 500px;
+  height: auto;
+  position: absolute;
+  top: 200px;
+  left: 1100px;
+}
+
+
+/*TABELAS*/
+.tbesquerda {
+  border-collapse: collapse;
+  width: 100%;
+  color: purple;
+  text-align: center;
+  width:70%;
+  font-family: 'Roboto Mono', monospace;
+  margin: 0 auto;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  text-transform: uppercase;
+}
+
+.tbdireita {
+  border-collapse: collapse;
+  width: 100%;
+  color: purple;
+  text-align: center;
+  font-family: 'Roboto Mono', monospace;
+  width:70%;
+  margin: 0 auto;
+  margin-bottom: 30px; /* espaço abaixo da tabela */
+  margin-top: 30px;
+  text-transform: uppercase;
+}
+
+th, td {
+  border: 5px solid purple;
+  padding: 15px;
+  color: #000;
+  vertical-align:top;
+}
+
+th {
+  background: #AD49E1;
+}
+
+.img-tabela {
+  width: 150px;
+  height: auto;
+}
+
+caption {
+  text-align:left;
+  background: purple;
+  color:white;
+  padding: 16px;
+  font-weight:700;
+  font-size:18px;
+}
+
